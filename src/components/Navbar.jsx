@@ -34,12 +34,12 @@ function Navbar() {
             </div>
             <div className={`lg:hidden overflow-hidden transition-all shadow-[0_8px_12px_-4px_black] duration-300 ${menuOpen ? "max-h-96" : "max-h-0"}`}>
                 <ul className='flex flex-col gap-4 p-4'>
-                    <li className='cursor-pointer flex items-center gap-2 p-2'><IoHomeSharp />Home</li>
-                    <li className='cursor-pointer flex items-center gap-2 p-2'><PiUserCircleFill />About</li>
-                    <li className='cursor-pointer flex items-center gap-2 p-2'><SiHyperskill />Skills</li>
-                    <li className='cursor-pointer flex items-center gap-2 p-2'><FaBriefcase />Experience</li>
-                    <li className='cursor-pointer flex items-center gap-2 p-2'><AiFillProject />Projects</li>
-                    <li className='cursor-pointer flex items-center gap-2 p-2'><FaPhoneAlt />Contact</li>
+                    <a href='#home' className='cursor-pointer flex items-center gap-2 p-2'><IoHomeSharp />Home</a>
+                    <a href='#about' className='cursor-pointer flex items-center gap-2 p-2'><PiUserCircleFill />About</a>
+                    <a href='#skills' className='cursor-pointer flex items-center gap-2 p-2'><SiHyperskill />Skills</a>
+                    <a href='#experience' className='cursor-pointer flex items-center gap-2 p-2'><FaBriefcase />Experience</a>
+                    <a href='#projects' className='cursor-pointer flex items-center gap-2 p-2'><AiFillProject />Projects</a>
+                    <a href='#contact' className='cursor-pointer flex items-center gap-2 p-2'><FaPhoneAlt />Contact</a>
                 </ul>
             </div>
         </>
