@@ -20,7 +20,7 @@ function Home() {
                 </p>
                 <div className="flex flex-wrap gap-5 mt-10">
                     <a href="#contact" className="px-8 py-3 rounded-xl border border-[#5DA9FF] hover:bg-[#5DA9FF] hover:text-black transition-all duration-300">Contact Me</a>
-                    <a href={resume} download className="px-8 py-3 rounded-xl bg-[#105584] hover:bg-[#1b75b8] transition-all duration-300 shadow-[0_0_20px_rgba(93,169,255,.25)]">Resume</a>
+                    <a href={resume} download="Sathishkumar" className="px-8 py-3 rounded-xl bg-[#105584] hover:bg-[#1b75b8] transition-all duration-300 shadow-[0_0_20px_rgba(93,169,255,.25)]">Resume</a>
                 </div>
                 <div className="flex gap-5 mt-10">
                     <a href='https://github.com/sathish6387' target='_blank' className="w-12 h-12 rounded-full border border-[#23435F] flex justify-center items-center hover:border-[#5DA9FF] hover:text-[#5DA9FF] hover:shadow-[0_0_20px_rgba(93,169,255,.3)] transition-all">
