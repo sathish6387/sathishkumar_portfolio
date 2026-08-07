@@ -1,34 +1,37 @@
 import React from "react";
 import { experiences } from "../assets/details.jsx";
 import { FaBriefcase } from "react-icons/fa";
+import ScrollReveal from "./ScrollReveal";
 
 
-function Experience(){
+function Experience() {
     return (
         <div id="experience" className="w-[90%] lg:w-[80%] mx-auto py-8" >
-            <h2 className="text-4xl font-bold text-center mb-16">Experience</h2>
-            <div className="relative border-l-2 border-[#2B5F8D] ml-4">
+            <ScrollReveal as="h2" direction="up" duration={650} className="text-4xl font-bold text-center mb-16 text-[#172033]">Experience</ScrollReveal>
+            <div className="space-y-8">
                 {experiences.map((exp, index) => (
-                    <div key={index} className="relative pl-10 pb-14">
-                        <div className="absolute -left-[17px] top-2 w-8 h-8 rounded-full bg-[#105584] flex items-center justify-center shadow-[0_0_15px_rgba(93,169,255,.5)]">
-                            <FaBriefcase className="text-white text-sm" />
-                        </div>
-                        <div className="bg-[#0C1C2B] border border-[#23435F] rounded-2xl p-6 transition-all duration-300 hover:border-[#5DA9FF] hover:-translate-y-2 hover:shadow-[0_0_25px_rgba(93,169,255,.3)] ">
-                            <div className="flex flex-col md:flex-row md:justify-between md:items-center">
-                                <div>
-                                    <h3 className="text-2xl font-semibold">{exp.role}</h3>
-                                    <p className="text-[#5DA9FF] mt-1">{exp.company}</p>
+                    <ScrollReveal key={index} as="div" direction="up" duration={700} delay={index * 80} className="bg-[#FFFFFF] border border-[#D6DEE8] rounded-3xl p-8 transition-all duration-300 hover:border-[#2F6F9F] hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(23,32,51,0.08)]">
+                        <div className="flex flex-col gap-4 lg:flex-row lg:justify-between lg:items-start">
+                            <div>
+                                <div className="inline-flex items-center gap-3 mb-3">
+                                    <div className="w-10 h-10 rounded-full bg-[#EEF2F6] flex items-center justify-center text-[#2F6F9F]">
+                                        <FaBriefcase className="text-lg" />
+                                    </div>
+                                    <div>
+                                        <h3 className="text-2xl font-semibold text-[#172033]">{exp.role}</h3>
+                                        <p className="text-[#2F6F9F] mt-1">{exp.company}</p>
+                                    </div>
                                 </div>
-                                <span className="text-gray-400 mt-2 md:mt-0">{exp.duration}</span>
                             </div>
-                            <p className="text-gray-300 leading-8 mt-5">{exp.description}</p>
-                            <div className="flex flex-wrap gap-3 mt-6">
-                                {exp.tech.map((tech, i) => (
-                                    <span key={i} className="px-4 py-2 rounded-full bg-[#16304D] border border-[#2B5F8D] text-sm hover:border-[#5DA9FF] transition">{tech}</span>
-                                ))}
-                            </div>
+                            <span className="text-[#5B6575] whitespace-nowrap">{exp.duration}</span>
                         </div>
-                    </div>
+                        <p className="text-[#5B6575] leading-8 mt-5">{exp.description}</p>
+                        <div className="flex flex-wrap gap-3 mt-6">
+                            {exp.tech.map((tech, i) => (
+                                <span key={i} className="px-4 py-2 rounded-full bg-[#EEF2F6] border border-[#D6DEE8] text-sm text-[#2F6F9F] transition">{tech}</span>
+                            ))}
+                        </div>
+                    </ScrollReveal>
                 ))}
             </div>
         </div>
