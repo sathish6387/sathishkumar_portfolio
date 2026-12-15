@@ -1,10 +1,10 @@
+import delivery from "./Zento_logo.png";
+import music from "./play_logo.png";
+import tasks from "./todo_logo.png";
+import weather from "./weather_logo.png";
 import { FaReact, FaHtml5, FaCss3Alt, FaBootstrap, FaGitAlt, FaGithub, FaCode, FaLaptopCode, FaDatabase, FaTools } from "react-icons/fa";
 import { RiJavascriptFill, RiTailwindCssFill } from "react-icons/ri";
 import { SiPhp, SiMysql, SiMongodb } from "react-icons/si";
-import zento_logo from "../assets/Zento_logo.png";
-import play_logo from "../assets/play_logo.png";
-import todo_logo from "../assets/todo_logo.png";
-import weather_logo from "../assets/weather_logo.png";
 
 export const skills = [
     {
@@ -70,7 +70,7 @@ export const projects = [
     {
         title: "Zento Delivery",
         description: "A Swiggy-inspired food delivery application with restaurant listing, cart management, search, filtering, and responsive UI.",
-        image: zento_logo,
+        image: delivery,
         github: "https://github.com/sathish6387/zentoDelivery",
         live: "https://zento-delivery.vercel.app/",
         tech: ["React", "Redux Toolkit", "Tailwind CSS"],
@@ -78,7 +78,7 @@ export const projects = [
     {
         title: "ZeninzoPlay",
         description: "A Spotify-inspired music streaming application featuring playlists, audio playback, and a responsive interface.",
-        image: play_logo,
+        image: music,
         github: "https://github.com/sathish6387/zeninzoPlay",
         live: "https://zeninzo-play.vercel.app/",
         tech: ["React", "Tailwind CSS"],
@@ -86,7 +86,7 @@ export const projects = [
     {
         title: "To-Do List",
         description: "A simple task management application with add, update, delete, and status management features.",
-        image: todo_logo,
+        image: tasks,
         github: "https://github.com/sathish6387/sk_todo_list",
         live: "https://sathish6387.github.io/sk_todo_list/",
         tech: ["HTML", "CSS", "JavaScript"],
@@ -94,7 +94,7 @@ export const projects = [
     {
         title: "Weather App",
         description: "Weather forecasting application using OpenWeather API with real-time weather updates.",
-        image: weather_logo,
+        image: weather,
         github: "https://github.com/sathish6387/weather_site",
         live: "#",
         tech: ["HTML", "CSS", "JavaScript", "API"],

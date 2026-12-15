@@ -1,48 +1,41 @@
-import React from 'react';
-import sathish_img from '../assets/sathish_image.png';
-import resume from '../assets/resume.pdf';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
-import { HiOutlineMail } from 'react-icons/hi';
-import ScrollReveal from './ScrollReveal';
+import portrait from "../assets/sathish-original.png";
+import resume from "../assets/resume.pdf";
+import { FiArrowDownRight, FiDownload } from "react-icons/fi";
+import { Socials } from "./Footer";
+import { skills } from "../assets/details";
 
-function Home() {
-    return (
-        <div id="home" className="w-[90%] lg:w-[80%] mx-auto min-h-screen flex flex-col-reverse lg:flex-row items-center justify-between gap-16 py-5 lg:-mt-10">
-            <ScrollReveal as="div" direction="up" duration={700} className="w-full lg:w-1/2">
-                <div className="w-full">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#D6DEE8] bg-[#EEF2F6] mb-6">
-                        <span className="w-2 h-2 rounded-full bg-[#2F6F9F] animate-pulse"></span>
-                        <span className="text-sm text-[#5B6575]">Available for Work</span>
-                    </div>
-                    <p className="text-xl text-[#5B6575]">Hello, I'm</p>
-                    <h1 className="text-4xl md:text-6xl font-bold mt-2 bg-gradient-to-r from-[#172033] to-[#2F6F9F] bg-clip-text text-transparent">Sathishkumar</h1>
-                    <h2 className="text-2xl mt-4 font-semibold text-[#2F6F9F]">Web Developer</h2>
-                    <p className="mt-8 text-[#5B6575] leading-8 max-w-xl">
-                        I build modern, responsive, and user-friendly web applications using React, JavaScript, and Tailwind CSS. Passionate about creating clean interfaces, writing maintainable code, and delivering seamless digital experiences.
-                    </p>
-                    <div className="flex flex-wrap gap-5 mt-10">
-                        <a href="#contact" className="px-8 py-3 rounded-xl border border-[#D6DEE8] bg-[#FFFFFF] text-[#172033] hover:bg-[#EEF2F6] hover:text-[#2F6F9F] transition-all duration-300">Contact Me</a>
-                        <a href={resume} download className="px-8 py-3 rounded-xl bg-[#2F6F9F] text-white hover:bg-[#245A82] transition-all duration-300 shadow-[0_10px_25px_rgba(23,32,51,0.08)]">Resume</a>
-                    </div>
-                    <div className="flex gap-5 mt-10">
-                        <a href='https://github.com/sathish6387' target='_blank' className="w-12 h-12 rounded-full border border-[#D6DEE8] bg-[#FFFFFF] text-[#5B6575] flex justify-center items-center hover:border-[#2F6F9F] hover:text-[#2F6F9F] hover:shadow-[0_8px_20px_rgba(23,32,51,0.08)] transition-all">
-                            <FaGithub size={22} />
-                        </a>
-                        <a href='https://www.linkedin.com/in/sathishkumar-g-sk6380' target='_blank' className="w-12 h-12 rounded-full border border-[#D6DEE8] bg-[#FFFFFF] text-[#5B6575] flex justify-center items-center hover:border-[#2F6F9F] hover:text-[#2F6F9F] hover:shadow-[0_8px_20px_rgba(23,32,51,0.08)] transition-all">
-                            <FaLinkedin size={22} />
-                        </a>
-                        <a href='mailto:sathishkumarsk6387@gmail.com' target='_blank' className="w-12 h-12 rounded-full border border-[#D6DEE8] bg-[#FFFFFF] text-[#5B6575] flex justify-center items-center hover:border-[#2F6F9F] hover:text-[#2F6F9F] hover:shadow-[0_8px_20px_rgba(23,32,51,0.08)] transition-all">
-                            <HiOutlineMail size={22} />
-                        </a>
-                    </div>
-                </div>
-            </ScrollReveal>
-            <ScrollReveal as="div" direction="scale" duration={800} delay={80} className="relative">
-                <div className="absolute inset-0 rounded-3xl bg-[#2F6F9F]/10 blur-3xl scale-110"></div>
-                <img src={sathish_img} alt="Sathishkumar" className="relative w-[340px] md:w-[420px] rounded-3xl border border-[#D6DEE8] shadow-[0_15px_35px_rgba(23,32,51,0.08)] hover:scale-105 transition duration-500" />
-            </ScrollReveal>
-        </div>
-    )
+
+const stack = [skills[1].items[2], skills[0].items[0], skills[1].items[4], skills[0].items[1], ...skills[2].items, ...skills[3].items, ...skills[1].items.slice(0,2)];
+
+export default function Home() {
+  return <section className="wrap hero">
+    <div className="hero-copy">
+      <p className="availability">Available for work</p>
+      <h1 className="w-full max-w-5xl">Sathishkumar<span>.</span><em>Web Developer</em></h1>
+      <p className="intro">I build responsive web applications with React, JavaScript, and PHP, from the interface to the database.</p>
+      <div className="actions">
+        <a className="button dark" href="#projects">View projects <FiArrowDownRight /></a>
+        <a className="button" href={resume} download="Sathishkumar-Resume.pdf">Resume <FiDownload /></a>
+      </div>
+      <Socials />
+    </div>
+    <figure className="portrait">
+      <div className="disc" />
+      <div className="crop"><img src={portrait} alt="Sathishkumar" fetchPriority="high" /></div>
+      <svg className="rays" viewBox="0 0 80 78" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" aria-hidden="true">
+        <path d="M8 36 Q13 19 19 6 M29 49 Q46 30 60 22 M42 69 L74 62" />
+      </svg>
+      <figcaption>That’s me!
+        <svg viewBox="0 0 125 70" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M5 63 C65 65 90 25 63 25 C44 25 64 72 118 6 M99 10 L120 4 L117 24"/>
+        </svg>
+      </figcaption>
+    </figure>
+  </section>;
 }
 
-export default Home;
+export function Marquee() {
+  return <div className="ticker" aria-hidden="true">
+      {[0,1].map(copy => <div key={copy}>{stack.map(item => <span key={item.name}>{item.icon}{item.name}</span>)}</div>)}
+    </div>;
+}
