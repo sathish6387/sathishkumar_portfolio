@@ -69,6 +69,13 @@ export const experiences = [
 
 export const projects = [
     {
+        title: "CreatorHub",
+        description: "A screenwriting workspace where filmmakers can write scripts, reorder scenes, track cast and locations, and compare drafts.",
+        image: creatorHub,
+        live: "https://creatorhub-murex.vercel.app/",
+        tech: ["React", "Node.js", "Express", "MongoDB"],
+    },
+    {
         title: "Zento Delivery",
         description: "A Swiggy-inspired food delivery application with restaurant listing, cart management, search, filtering, and responsive UI.",
         image: delivery,
@@ -99,12 +106,5 @@ export const projects = [
         github: "https://github.com/sathish6387/weather_site",
         live: "#",
         tech: ["HTML", "CSS", "JavaScript", "API"],
-    },
-    {
-        title: "CreatorHub",
-        description: "A screenwriting workspace where filmmakers can write scripts, reorder scenes, track cast and locations, and compare drafts.",
-        image: creatorHub,
-        live: "https://creatorhub-murex.vercel.app/",
-        tech: ["React", "Node.js", "Express", "MongoDB"],
     },
 ];

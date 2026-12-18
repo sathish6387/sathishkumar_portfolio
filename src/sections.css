@@ -23,11 +23,11 @@ small {font-size:14px}
 .project-heading em {display:block}
 .gallery article+article {margin-top:80px}
 .art {display:grid;place-items:center;background:var(--cream);aspect-ratio:1.7;border-radius:22px;overflow:hidden;margin-bottom:24px}
-.gallery article:nth-child(2) .art {background:var(--sage)}
-.gallery article:nth-child(3) .art {background:var(--mint)}
-.gallery article:nth-child(4) .art {background:linear-gradient(140deg,var(--mint),var(--sage))}
+.gallery article:nth-child(3) .art {background:var(--sage)}
+.gallery article:nth-child(4) .art {background:var(--mint)}
+.gallery article:nth-child(5) .art {background:linear-gradient(140deg,var(--mint),var(--sage))}
 .art img {width:38%;aspect-ratio:1;object-fit:contain;transition:transform .7s ease-out}
-.gallery article:first-child .art img {mix-blend-mode:multiply}
+.gallery article:nth-child(2) .art img {mix-blend-mode:multiply}
 .links a,footer>a {gap:8px;font-weight:560}
 #contact {background:var(--ink);color:var(--paper);padding-top:9vw}
 #contact h2 {font-size:clamp(74px,12vw,190px)}
