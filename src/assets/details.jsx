@@ -2,6 +2,7 @@ import delivery from "./Zento_logo.png";
 import music from "./play_logo.png";
 import tasks from "./todo_logo.png";
 import weather from "./weather_logo.png";
+import creatorHub from "./creatorHub_logo.png";
 import { FaReact, FaHtml5, FaCss3Alt, FaBootstrap, FaGitAlt, FaGithub, FaCode, FaLaptopCode, FaDatabase, FaTools } from "react-icons/fa";
 import { RiJavascriptFill, RiTailwindCssFill } from "react-icons/ri";
 import { SiPhp, SiMysql, SiMongodb } from "react-icons/si";
@@ -98,5 +99,12 @@ export const projects = [
         github: "https://github.com/sathish6387/weather_site",
         live: "#",
         tech: ["HTML", "CSS", "JavaScript", "API"],
+    },
+    {
+        title: "CreatorHub",
+        description: "A screenwriting workspace where filmmakers can write scripts, reorder scenes, track cast and locations, and compare drafts.",
+        image: creatorHub,
+        live: "https://creatorhub-murex.vercel.app/",
+        tech: ["React", "Node.js", "Express", "MongoDB"],
     },
 ];

@@ -15,7 +15,7 @@ export default function Project() {
         <p>{project.description}</p>
         <div className="links">
           {project.live !== "#" && <a href={project.live} target="_blank" rel="noreferrer">Live demo <FiArrowUpRight /></a>}
-          <a href={project.github} target="_blank" rel="noreferrer">Source code <FaGithub /></a>
+          {project.github && <a href={project.github} target="_blank" rel="noreferrer">Source code <FaGithub /></a>}
         </div>
       </article>)}</div>
   </section>;
